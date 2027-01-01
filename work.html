@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work, Sahir Abbas</title>
+<meta name="description" content="Sahir Abbas: DevOps engineer with 10+ years in multi-cloud, Kubernetes, GitOps and GPU infrastructure.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..750&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<canvas aria-hidden="true"></canvas>
+<nav aria-label="Pages"><a href="index.html">Home</a><a href="architecture.html">Architecture</a><a href="work.html" aria-current="page">Work</a><a href="experience.html">Experience</a><a href="contact.html">Contact</a><a href="https://github.com/sahirabbas">GitHub</a></nav>
+<div class="page"><h1>Engineering work</h1></div>
+</header>
+<main>
+<h2 id="work">Selected engineering work</h2>
+<details name="case" open><summary><h3>Federated GPU platform for ML workloads</h3><p>Make physical GPUs usable across clusters and clouds.</p></summary><div class="fleet">
+<div class="row"><div class="node">Amazon EKS</div><div class="node">Azure AKS</div><div class="node">Google GKE</div></div>
+<div class="link"></div><div class="hub">Liqo</div><div class="link"></div>
+<div class="gpus" role="img" aria-label="Eight GPU instances running k0s"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<p>k0s on eight GPU instances, provisioned with Incus and PCI passthrough, serving distributed ML workloads.</p>
+</div><ul><li>PCI passthrough gives instances direct access to physical GPUs.</li><li>k0s provides the Kubernetes layer on the GPU instances.</li><li>Liqo connects them with EKS, AKS and GKE.</li><li>An in-house GPU-aware platform orchestrates the distributed workloads.</li></ul><p class="stack">Stack: Incus, k0s, Liqo, EKS, AKS, GKE</p></details><details name="case"><summary><h3>Self-healing infrastructure with LLMs</h3><p>Detect issues, remediate them and keep the team informed.</p></summary><ol class="flow"><li><b>Detect</b><span>Automated issue detection</span></li><li><b>Reason</b><span>Ollama-based LLMs</span></li><li><b>Remediate</b><span>OpenClaw automation</span></li><li><b>Notify</b><span>Microsoft Teams</span></li></ol><ul><li>Models are served through Ollama.</li><li>Remediation and real-time notifications are part of the same workflow.</li></ul><p class="stack">Stack: Ollama, OpenClaw, Microsoft Teams</p></details><details name="case"><summary><h3>GitOps and tested infrastructure</h3><p>Make infrastructure changes repeatable, reviewable and version controlled.</p></summary><ol class="flow"><li><b>Write</b><span>Modular Terraform</span></li><li><b>Test</b><span>Terratest cases</span></li><li><b>Build</b><span>GitLab CI and Helm</span></li><li><b>Deploy</b><span>ArgoCD from Git</span></li></ol><ul><li>Reusable modules carry their own tests.</li><li>Git is the record of what gets deployed.</li></ul><p class="stack">Stack: Terraform, Terratest, GitLab CI, Helm, ArgoCD</p></details><details name="case"><summary><h3>Credential safety before it becomes an outage</h3><p>Catch expiring credentials early and rotate critical secrets.</p></summary><ol class="flow"><li><b>Watch</b><span>Service Principal expiry</span></li><li><b>Alert</b><span>Prometheus</span></li><li><b>Rotate</b><span>Vault and scripts</span></li></ol><ul><li>A custom monitor exposes Service Principal expiry to Prometheus for early alerts.</li><li>Critical secrets rotate automatically through Vault.</li></ul><p class="stack">Stack: Prometheus, HashiCorp Vault, Azure</p></details>
+
+</main>
+<footer><p><a href="contact.html">Contact me</a> or see my code on <a href="https://github.com/sahirabbas">GitHub</a>.</p></footer>
+<div id="bar"></div>
+<script src="app.js"></script>
+</body>
+</html>
