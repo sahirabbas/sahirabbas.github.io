@@ -152,6 +152,8 @@ dt, dd { margin: 0; padding: .85rem 0; border-bottom: 1px solid var(--line); }
 dt { font-weight: 700; }
 dd { color: var(--muted); }
 form { display: grid; gap: 1rem; max-width: 38rem; margin-top: 1.4rem; }
+.follow-up-note { max-width: 38rem; margin-top: 1.25rem; padding-top: .9rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+.privacy-note { max-width: 38rem; margin-top: .35rem; color: var(--muted); font-size: .78rem; }
 .linkedin-card { max-width: 48rem; margin: 1.5rem 0 2rem; padding: 1.25rem 1.4rem; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; border: 1px solid #b8d5c2; border-left: 4px solid var(--accent); border-radius: .55rem; background: linear-gradient(110deg, #e8f3ec, #f8faf8 72%); }
 .linkedin-kicker { color: var(--accent); font-size: .68rem; font-weight: 700; letter-spacing: .13em; }
 .linkedin-card h3 { margin: .15rem 0 .1rem; display: flex; align-items: center; gap: .55rem; }
