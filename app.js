@@ -27,7 +27,7 @@ if (form) form.addEventListener('submit', async event => {
     const response = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
     if (!response.ok) throw new Error('Request failed');
     form.reset();
-    status.textContent = 'Message sent. Thank you.';
+    status.textContent = 'Your message was accepted by the form service. If I don’t reply, please contact me on LinkedIn.';
   } catch {
     status.textContent = 'The message was not sent. Please try again, or reach me on GitHub.';
   }

@@ -152,6 +152,13 @@ dt, dd { margin: 0; padding: .85rem 0; border-bottom: 1px solid var(--line); }
 dt { font-weight: 700; }
 dd { color: var(--muted); }
 form { display: grid; gap: 1rem; max-width: 38rem; margin-top: 1.4rem; }
+.linkedin-card { max-width: 48rem; margin: 1.5rem 0 2rem; padding: 1.25rem 1.4rem; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; border: 1px solid #b8d5c2; border-left: 4px solid var(--accent); border-radius: .55rem; background: linear-gradient(110deg, #e8f3ec, #f8faf8 72%); }
+.linkedin-kicker { color: var(--accent); font-size: .68rem; font-weight: 700; letter-spacing: .13em; }
+.linkedin-card h3 { margin: .15rem 0 .1rem; display: flex; align-items: center; gap: .55rem; }
+.linkedin-logo { flex: 0 0 auto; width: 1.7rem; height: 1.7rem; }
+.linkedin-card p { margin: 0; color: var(--muted); font-size: .9rem; }
+.linkedin-button { flex: 0 0 auto; display: inline-flex; align-items: center; gap: .55rem; padding: .7rem 1rem; border: 1px solid var(--accent); border-radius: .4rem; background: var(--accent); color: white; font-size: .88rem; font-weight: 700; text-decoration: none; transition: background .2s, transform .2s; }
+.linkedin-button:hover { transform: translateY(-1px); background: var(--accent-dark); color: white; }
 label { display: grid; gap: .35rem; font-size: .9rem; font-weight: 600; }
 input, textarea { width: 100%; padding: .7rem .8rem; border: 1px solid #cbd6cf; border-radius: .4rem; background: var(--surface); color: var(--ink); font: inherit; }
 textarea { resize: vertical; }
@@ -171,6 +178,7 @@ footer { padding: 1.5rem 0 2.5rem; border-top: 1px solid var(--line); color: var
   .facts li { padding-inline: .5rem; }
   .page { padding: 2.7rem 0; }
   main { padding-top: 2.5rem; padding-bottom: 3rem; }
+  .linkedin-card { align-items: flex-start; flex-direction: column; }
   .dec { grid-template-columns: 1fr; }
   article { grid-template-columns: 1fr; gap: .35rem; }
   dl { grid-template-columns: 1fr; }
